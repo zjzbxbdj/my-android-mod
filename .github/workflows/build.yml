@@ -16,10 +16,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
+        
       - name: Install Android build tools
         run: |
           sdkmanager "platforms;android-28" "ndk;28.2.13676358"
